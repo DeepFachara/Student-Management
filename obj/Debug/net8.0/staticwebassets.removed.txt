@@ -1,0 +1,3 @@
+C:\Users\Deep\OneDrive\Desktop\.NET\StudentManagement\StudentManagement\wwwroot\index.html
+C:\Users\Deep\OneDrive\Desktop\.NET\StudentManagement\StudentManagement\wwwroot\script.js
+C:\Users\Deep\OneDrive\Desktop\.NET\StudentManagement\StudentManagement\wwwroot\style.css
